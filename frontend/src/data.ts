@@ -119,7 +119,7 @@ export const projects: Project[] = [
     mainheading: "Amrutsiddhi Residential Plot, Nagpur",
     buttonText: "View Amrutsiddhi Project ",
     category: "47-Acre Premium Residential",
-    location: "Mouza Deoli (Nistane), Kh. No. 21/1,4,5, Nagpur",
+    location: "Mouza Deoli (Nistane), Kh. No. 21/1,4,5, Wardha Road, Nagpur",
     googlelocation: "Amrutsiddhi Project Location – Google Maps",
     googledescription:
       "Scan the QR code to find Amrutsiddhi at Mouza Deoli (Nistane), Nagpur. Get the exact project location and directions through Google Maps.",
